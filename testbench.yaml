@@ -1,0 +1,2 @@
+providers:
+    - BobWez98\ProfanityCheckClient\ServiceProvider
